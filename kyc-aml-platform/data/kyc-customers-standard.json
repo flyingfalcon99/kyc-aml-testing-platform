@@ -1,0 +1,2902 @@
+[
+  {
+    "customerId": "d37d29c8-2961-49c7-8dc3-2273c3b860bb",
+    "personalInfo": {
+      "firstName": "Gilberto",
+      "lastName": "Hilpert",
+      "fullName": "Gilberto Hilpert",
+      "gender": "male",
+      "dateOfBirth": "1992-12-29",
+      "age": 34,
+      "nationality": "GR",
+      "email": "Gilberto.Hilpert42@yahoo.com",
+      "phone": "+17229958534"
+    },
+    "address": {
+      "street": "613 Hermiston Landing",
+      "city": "Port Conradstead",
+      "state": "WI",
+      "zipCode": "41466",
+      "country": "Sri Lanka"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "PASSPORT",
+        "number": "HYBRPB8FQ",
+        "issuingCountry": "BR",
+        "issueDate": "2025-08-14",
+        "expiryDate": "2033-07-22",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "HDSDIZ5KHUG6",
+        "issueDate": "2024-11-29"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Lead Quality Director",
+      "employer": "Oberbrunner, Larson and Jacobson",
+      "annualIncome": 349056,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 4
+    },
+    "riskAssessment": {
+      "riskScore": 89,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "32601811",
+      "accountType": "BUSINESS",
+      "openDate": "2023-02-19",
+      "kycStatus": "REJECTED",
+      "kycVerificationDate": "2025-12-06"
+    }
+  },
+  {
+    "customerId": "dd3e6625-2c05-4a0c-a685-3acb8ebf08ca",
+    "personalInfo": {
+      "firstName": "Wilbert",
+      "lastName": "Prosacco",
+      "fullName": "Wilbert Prosacco",
+      "gender": "male",
+      "dateOfBirth": "1982-07-06",
+      "age": 44,
+      "nationality": "BG",
+      "email": "Wilbert.Prosacco@gmail.com",
+      "phone": "+10841187075"
+    },
+    "address": {
+      "street": "5114 Theresa Wells",
+      "city": "Fort Felicityland",
+      "state": "SD",
+      "zipCode": "09354",
+      "country": "Russian Federation"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "Y45FPQ9UY",
+        "issuingCountry": "PK",
+        "issueDate": "2020-06-30",
+        "expiryDate": "2031-11-02",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "GTJXK60KSHBM",
+        "issueDate": "2024-10-14"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Regional Functionality Manager",
+      "employer": "Stiedemann, Schneider and Kiehn",
+      "annualIncome": 426719,
+      "sourceOfFunds": "EMPLOYMENT",
+      "expectedMonthlyTransactions": 106
+    },
+    "riskAssessment": {
+      "riskScore": 88,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "83786284",
+      "accountType": "SAVINGS",
+      "openDate": "2024-09-24",
+      "kycStatus": "REJECTED",
+      "kycVerificationDate": "2025-07-26"
+    }
+  },
+  {
+    "customerId": "83fe706d-64fe-4cba-bc98-8cb27f950b8b",
+    "personalInfo": {
+      "firstName": "Homer",
+      "lastName": "Maggio",
+      "fullName": "Homer Maggio",
+      "gender": "male",
+      "dateOfBirth": "1968-05-18",
+      "age": 58,
+      "nationality": "PK",
+      "email": "Homer_Maggio@hotmail.com",
+      "phone": "+16873280430"
+    },
+    "address": {
+      "street": "3778 Gleason Terrace",
+      "city": "Holliscester",
+      "state": "MN",
+      "zipCode": "23364",
+      "country": "Saint Lucia"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "RESIDENCE_PERMIT",
+        "number": "SKBTYMDGZ",
+        "issuingCountry": "PK",
+        "issueDate": "2017-09-28",
+        "expiryDate": "2028-10-12",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "OPUB7BARJYBK",
+        "issueDate": "2025-08-19"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Central Creative Planner",
+      "employer": "Rau, Cormier and Beatty",
+      "annualIncome": 346886,
+      "sourceOfFunds": "INHERITANCE",
+      "expectedMonthlyTransactions": 82
+    },
+    "riskAssessment": {
+      "riskScore": 10,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "07580301",
+      "accountType": "BUSINESS",
+      "openDate": "2024-03-04",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2026-02-23"
+    }
+  },
+  {
+    "customerId": "807fdb16-9499-43a8-8b72-0b940c85132b",
+    "personalInfo": {
+      "firstName": "Wilfred",
+      "lastName": "Walsh",
+      "fullName": "Wilfred Walsh",
+      "gender": "male",
+      "dateOfBirth": "1944-10-01",
+      "age": 82,
+      "nationality": "RU",
+      "email": "Wilfred.Walsh81@gmail.com",
+      "phone": "+14897697411"
+    },
+    "address": {
+      "street": "93614 Central Street",
+      "city": "Fort Worth",
+      "state": "PA",
+      "zipCode": "95389",
+      "country": "Mauritania"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "NATIONAL_ID",
+        "number": "SK5NSH3TD",
+        "issuingCountry": "NF",
+        "issueDate": "2022-10-17",
+        "expiryDate": "2030-06-14",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "GVAMHJANQOD2",
+        "issueDate": "2025-01-10"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Product Interactions Agent",
+      "employer": "Robel Group",
+      "annualIncome": 278432,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 143
+    },
+    "riskAssessment": {
+      "riskScore": 22,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "31319190",
+      "accountType": "SAVINGS",
+      "openDate": "2021-08-06",
+      "kycStatus": "PENDING",
+      "kycVerificationDate": "2025-08-01"
+    }
+  },
+  {
+    "customerId": "d8ef3255-927e-485d-a2de-4c77ec03d51a",
+    "personalInfo": {
+      "firstName": "Elvira",
+      "lastName": "Cummings",
+      "fullName": "Elvira Cummings",
+      "gender": "female",
+      "dateOfBirth": "2007-07-03",
+      "age": 19,
+      "nationality": "AG",
+      "email": "Elvira_Cummings@gmail.com",
+      "phone": "+18053450629"
+    },
+    "address": {
+      "street": "7053 Baumbach Islands",
+      "city": "Wavachester",
+      "state": "IN",
+      "zipCode": "92691",
+      "country": "Niue"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "PASSPORT",
+        "number": "SCQWJOQOD",
+        "issuingCountry": "CO",
+        "issueDate": "2022-04-10",
+        "expiryDate": "2034-05-17",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "14AILUNNPH7F",
+        "issueDate": "2025-02-01"
+      }
+    },
+    "financialProfile": {
+      "occupation": "District Metrics Liaison",
+      "employer": "Ziemann - Franecki",
+      "annualIncome": 200663,
+      "sourceOfFunds": "EMPLOYMENT",
+      "expectedMonthlyTransactions": 47
+    },
+    "riskAssessment": {
+      "riskScore": 79,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "33119509",
+      "accountType": "SAVINGS",
+      "openDate": "2025-07-07",
+      "kycStatus": "REJECTED",
+      "kycVerificationDate": "2025-12-21"
+    }
+  },
+  {
+    "customerId": "13d3ba6b-12ce-4ed0-b51c-4a837cef321a",
+    "personalInfo": {
+      "firstName": "Christopher",
+      "lastName": "Shanahan",
+      "fullName": "Christopher Shanahan",
+      "gender": "male",
+      "dateOfBirth": "1975-02-07",
+      "age": 51,
+      "nationality": "CO",
+      "email": "Christopher_Shanahan@yahoo.com",
+      "phone": "+18062530826"
+    },
+    "address": {
+      "street": "1557 Vesta Passage",
+      "city": "Henriboro",
+      "state": "OH",
+      "zipCode": "87974",
+      "country": "Panama"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "NATIONAL_ID",
+        "number": "VDKKI7U0A",
+        "issuingCountry": "AT",
+        "issueDate": "2021-11-18",
+        "expiryDate": "2034-06-08",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "WOL30R3S94MF",
+        "issueDate": "2024-06-24"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Investor Brand Strategist",
+      "employer": "Koch, Toy and Batz",
+      "annualIncome": 346019,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 78
+    },
+    "riskAssessment": {
+      "riskScore": 71,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "93370818",
+      "accountType": "SAVINGS",
+      "openDate": "2023-10-01",
+      "kycStatus": "REJECTED",
+      "kycVerificationDate": "2026-03-19"
+    }
+  },
+  {
+    "customerId": "b81a5230-aa93-4925-8fa3-a2209041ecdc",
+    "personalInfo": {
+      "firstName": "Albert",
+      "lastName": "Grimes",
+      "fullName": "Albert Grimes",
+      "gender": "male",
+      "dateOfBirth": "1965-07-22",
+      "age": 61,
+      "nationality": "SG",
+      "email": "Albert_Grimes73@gmail.com",
+      "phone": "+12918017988"
+    },
+    "address": {
+      "street": "262 Quinton Mill",
+      "city": "Belleville",
+      "state": "MA",
+      "zipCode": "66229",
+      "country": "French Southern Territories"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "PASSPORT",
+        "number": "WN1SHARGX",
+        "issuingCountry": "FI",
+        "issueDate": "2018-04-18",
+        "expiryDate": "2030-11-03",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "PUCGIHNNRJMC",
+        "issueDate": "2024-11-08"
+      }
+    },
+    "financialProfile": {
+      "occupation": "National Markets Liaison",
+      "employer": "Larkin, Schroeder and Steuber",
+      "annualIncome": 46046,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 12
+    },
+    "riskAssessment": {
+      "riskScore": 51,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "74005996",
+      "accountType": "SAVINGS",
+      "openDate": "2021-10-10",
+      "kycStatus": "REQUIRES_REVIEW",
+      "kycVerificationDate": "2026-03-11"
+    }
+  },
+  {
+    "customerId": "a3219f5d-63c2-4b04-a5d5-9fb78fa041fe",
+    "personalInfo": {
+      "firstName": "Jaime",
+      "lastName": "Littel",
+      "fullName": "Jaime Littel",
+      "gender": "male",
+      "dateOfBirth": "1977-09-04",
+      "age": 49,
+      "nationality": "CV",
+      "email": "Jaime_Littel@gmail.com",
+      "phone": "+19128304851"
+    },
+    "address": {
+      "street": "20296 N 5th Street",
+      "city": "Reading",
+      "state": "NV",
+      "zipCode": "26811",
+      "country": "Afghanistan"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "NATIONAL_ID",
+        "number": "6NUVKLGVF",
+        "issuingCountry": "LY",
+        "issueDate": "2018-11-06",
+        "expiryDate": "2035-12-26",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "94KZKL3DRUDO",
+        "issueDate": "2025-09-23"
+      }
+    },
+    "financialProfile": {
+      "occupation": "International Integration Orchestrator",
+      "employer": "Torphy - Walker",
+      "annualIncome": 123433,
+      "sourceOfFunds": "EMPLOYMENT",
+      "expectedMonthlyTransactions": 20
+    },
+    "riskAssessment": {
+      "riskScore": 54,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "91449303",
+      "accountType": "CHECKING",
+      "openDate": "2022-05-07",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2026-04-05"
+    }
+  },
+  {
+    "customerId": "2b352122-fa39-484b-8744-0988187fa164",
+    "personalInfo": {
+      "firstName": "Lori",
+      "lastName": "Quigley",
+      "fullName": "Lori Quigley",
+      "gender": "female",
+      "dateOfBirth": "1984-10-30",
+      "age": 42,
+      "nationality": "LY",
+      "email": "Lori_Quigley9@gmail.com",
+      "phone": "+15610245301"
+    },
+    "address": {
+      "street": "8948 Derby Road",
+      "city": "West Evansstad",
+      "state": "UT",
+      "zipCode": "43362",
+      "country": "Zimbabwe"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "RESIDENCE_PERMIT",
+        "number": "STNAZREVA",
+        "issuingCountry": "TO",
+        "issueDate": "2017-04-24",
+        "expiryDate": "2027-09-07",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "VLVL2H5XA8PD",
+        "issueDate": "2024-12-04"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Customer Intranet Executive",
+      "employer": "Feeney - Huel",
+      "annualIncome": 336718,
+      "sourceOfFunds": "EMPLOYMENT",
+      "expectedMonthlyTransactions": 175
+    },
+    "riskAssessment": {
+      "riskScore": 1,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "76496388",
+      "accountType": "CHECKING",
+      "openDate": "2025-01-15",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2025-11-02"
+    }
+  },
+  {
+    "customerId": "fc5c8e71-de32-458c-9def-82a9fc0dc8b8",
+    "personalInfo": {
+      "firstName": "Winston",
+      "lastName": "Torp",
+      "fullName": "Winston Torp",
+      "gender": "male",
+      "dateOfBirth": "2002-02-18",
+      "age": 24,
+      "nationality": "US",
+      "email": "Winston.Torp38@hotmail.com",
+      "phone": "+12665351128"
+    },
+    "address": {
+      "street": "17463 Cristal Passage",
+      "city": "East Eric",
+      "state": "MO",
+      "zipCode": "90484",
+      "country": "Senegal"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "NATIONAL_ID",
+        "number": "GZGFWIKQV",
+        "issuingCountry": "CH",
+        "issueDate": "2016-06-02",
+        "expiryDate": "2029-07-06",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "067CR1QLY8XK",
+        "issueDate": "2025-09-17"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Investor Creative Executive",
+      "employer": "Stamm, Kiehn and Romaguera",
+      "annualIncome": 292633,
+      "sourceOfFunds": "BUSINESS",
+      "expectedMonthlyTransactions": 89
+    },
+    "riskAssessment": {
+      "riskScore": 77,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "82726447",
+      "accountType": "SAVINGS",
+      "openDate": "2025-05-26",
+      "kycStatus": "REJECTED",
+      "kycVerificationDate": "2025-07-14"
+    }
+  },
+  {
+    "customerId": "e011dff6-e1c7-44f6-bed9-244a5ef9c3a8",
+    "personalInfo": {
+      "firstName": "Marjorie",
+      "lastName": "Torphy",
+      "fullName": "Marjorie Torphy",
+      "gender": "female",
+      "dateOfBirth": "1984-10-30",
+      "age": 42,
+      "nationality": "MD",
+      "email": "Marjorie_Torphy@hotmail.com",
+      "phone": "+17631641007"
+    },
+    "address": {
+      "street": "261 Rath Overpass",
+      "city": "Cupertino",
+      "state": "KS",
+      "zipCode": "98653",
+      "country": "Benin"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "PASSPORT",
+        "number": "HBKFFBWEP",
+        "issuingCountry": "ZW",
+        "issueDate": "2016-05-12",
+        "expiryDate": "2027-12-12",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "DZIDGJU5KJ2B",
+        "issueDate": "2024-05-04"
+      }
+    },
+    "financialProfile": {
+      "occupation": "International Assurance Analyst",
+      "employer": "Reichert - Hartmann",
+      "annualIncome": 102255,
+      "sourceOfFunds": "INHERITANCE",
+      "expectedMonthlyTransactions": 33
+    },
+    "riskAssessment": {
+      "riskScore": 53,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "75037304",
+      "accountType": "BUSINESS",
+      "openDate": "2025-07-27",
+      "kycStatus": "REQUIRES_REVIEW",
+      "kycVerificationDate": "2025-12-26"
+    }
+  },
+  {
+    "customerId": "212d384d-072a-4453-a999-97354978b5d2",
+    "personalInfo": {
+      "firstName": "Francisco",
+      "lastName": "Kling",
+      "fullName": "Francisco Kling",
+      "gender": "male",
+      "dateOfBirth": "1948-04-28",
+      "age": 78,
+      "nationality": "SI",
+      "email": "Francisco.Kling@hotmail.com",
+      "phone": "+15002120149"
+    },
+    "address": {
+      "street": "347 Peyton Trace",
+      "city": "Kautzertown",
+      "state": "HI",
+      "zipCode": "36886",
+      "country": "Grenada"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "YRSM2AMWD",
+        "issuingCountry": "LI",
+        "issueDate": "2017-07-03",
+        "expiryDate": "2033-05-03",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "Y0AMUZCLRAHN",
+        "issueDate": "2024-10-08"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Corporate Directives Strategist",
+      "employer": "Hudson - Jacobs",
+      "annualIncome": 488824,
+      "sourceOfFunds": "BUSINESS",
+      "expectedMonthlyTransactions": 176
+    },
+    "riskAssessment": {
+      "riskScore": 65,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "33958998",
+      "accountType": "SAVINGS",
+      "openDate": "2022-01-25",
+      "kycStatus": "REQUIRES_REVIEW",
+      "kycVerificationDate": "2025-12-03"
+    }
+  },
+  {
+    "customerId": "c2e4b24f-fdda-4588-9a21-e921694e9474",
+    "personalInfo": {
+      "firstName": "Conrad",
+      "lastName": "Abernathy",
+      "fullName": "Conrad Abernathy",
+      "gender": "male",
+      "dateOfBirth": "1972-10-03",
+      "age": 54,
+      "nationality": "GA",
+      "email": "Conrad_Abernathy@gmail.com",
+      "phone": "+18071732830"
+    },
+    "address": {
+      "street": "79419 Price Haven",
+      "city": "North Christiana",
+      "state": "MN",
+      "zipCode": "04824",
+      "country": "New Zealand"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "PASSPORT",
+        "number": "AEQPWNJF1",
+        "issuingCountry": "SJ",
+        "issueDate": "2024-12-31",
+        "expiryDate": "2034-09-30",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "XPOLYGRSJAVQ",
+        "issueDate": "2024-08-08"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Forward Metrics Consultant",
+      "employer": "Heidenreich, Herzog and Swift",
+      "annualIncome": 433192,
+      "sourceOfFunds": "RETIREMENT",
+      "expectedMonthlyTransactions": 124
+    },
+    "riskAssessment": {
+      "riskScore": 92,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "25349515",
+      "accountType": "SAVINGS",
+      "openDate": "2022-08-20",
+      "kycStatus": "PENDING",
+      "kycVerificationDate": "2026-03-02"
+    }
+  },
+  {
+    "customerId": "83fa93a3-a583-416e-9e08-105fa8c15dab",
+    "personalInfo": {
+      "firstName": "Wilfred",
+      "lastName": "Hyatt",
+      "fullName": "Wilfred Hyatt",
+      "gender": "male",
+      "dateOfBirth": "1963-08-08",
+      "age": 63,
+      "nationality": "TT",
+      "email": "Wilfred.Hyatt@hotmail.com",
+      "phone": "+13049879402"
+    },
+    "address": {
+      "street": "367 Huels Falls",
+      "city": "San Ramon",
+      "state": "KY",
+      "zipCode": "88964",
+      "country": "Liechtenstein"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "PASSPORT",
+        "number": "PJMWLHU4P",
+        "issuingCountry": "AE",
+        "issueDate": "2017-12-15",
+        "expiryDate": "2032-08-25",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "CJQQVKSWORL5",
+        "issueDate": "2025-10-01"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Direct Configuration Officer",
+      "employer": "Olson - Donnelly",
+      "annualIncome": 161743,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 149
+    },
+    "riskAssessment": {
+      "riskScore": 44,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "20988157",
+      "accountType": "SAVINGS",
+      "openDate": "2025-08-25",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2025-11-23"
+    }
+  },
+  {
+    "customerId": "46f4616c-ecb2-4854-a967-cb45183c1490",
+    "personalInfo": {
+      "firstName": "Eddie",
+      "lastName": "Jerde",
+      "fullName": "Eddie Jerde",
+      "gender": "male",
+      "dateOfBirth": "1980-02-25",
+      "age": 46,
+      "nationality": "ER",
+      "email": "Eddie_Jerde@hotmail.com",
+      "phone": "+14101611040"
+    },
+    "address": {
+      "street": "235 Kaley Walk",
+      "city": "East Dorthabury",
+      "state": "NH",
+      "zipCode": "44670",
+      "country": "Georgia"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "PASSPORT",
+        "number": "FP46A0VHV",
+        "issuingCountry": "JP",
+        "issueDate": "2023-07-18",
+        "expiryDate": "2031-07-25",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "L7OEWU1HMBQA",
+        "issueDate": "2024-10-21"
+      }
+    },
+    "financialProfile": {
+      "occupation": "District Integration Officer",
+      "employer": "Harvey LLC",
+      "annualIncome": 348526,
+      "sourceOfFunds": "BUSINESS",
+      "expectedMonthlyTransactions": 134
+    },
+    "riskAssessment": {
+      "riskScore": 15,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "49803017",
+      "accountType": "BUSINESS",
+      "openDate": "2021-08-26",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2025-08-02"
+    }
+  },
+  {
+    "customerId": "13f08eaa-3b11-4e0c-a7d6-97c7aa2d1af5",
+    "personalInfo": {
+      "firstName": "Gwen",
+      "lastName": "Cole",
+      "fullName": "Gwen Cole",
+      "gender": "female",
+      "dateOfBirth": "1966-09-03",
+      "age": 60,
+      "nationality": "AI",
+      "email": "Gwen.Cole66@yahoo.com",
+      "phone": "+15577236403"
+    },
+    "address": {
+      "street": "54598 Alexandrea Lake",
+      "city": "Wisozkbury",
+      "state": "MD",
+      "zipCode": "10498",
+      "country": "Honduras"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "PASSPORT",
+        "number": "D7SMVF9HF",
+        "issuingCountry": "CD",
+        "issueDate": "2017-04-30",
+        "expiryDate": "2026-12-30",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "XVVRPTRRQJCA",
+        "issueDate": "2025-08-27"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Corporate Research Liaison",
+      "employer": "Crist Inc",
+      "annualIncome": 279317,
+      "sourceOfFunds": "BUSINESS",
+      "expectedMonthlyTransactions": 91
+    },
+    "riskAssessment": {
+      "riskScore": 15,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "89925264",
+      "accountType": "CHECKING",
+      "openDate": "2022-09-09",
+      "kycStatus": "REQUIRES_REVIEW",
+      "kycVerificationDate": "2025-05-05"
+    }
+  },
+  {
+    "customerId": "637bb210-d8fb-4ab8-bba5-239bdc527cc3",
+    "personalInfo": {
+      "firstName": "Marlon",
+      "lastName": "Leannon",
+      "fullName": "Marlon Leannon",
+      "gender": "male",
+      "dateOfBirth": "1957-08-13",
+      "age": 69,
+      "nationality": "SA",
+      "email": "Marlon_Leannon@yahoo.com",
+      "phone": "+18317043920"
+    },
+    "address": {
+      "street": "123 Langosh Corners",
+      "city": "South Auroreport",
+      "state": "ID",
+      "zipCode": "06436",
+      "country": "Democratic Republic of the Congo"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "RESIDENCE_PERMIT",
+        "number": "PD5N9WGWH",
+        "issuingCountry": "GI",
+        "issueDate": "2023-09-11",
+        "expiryDate": "2032-07-14",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "RMOMFR3TTTK0",
+        "issueDate": "2025-05-15"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Lead Response Developer",
+      "employer": "Baumbach - Keeling",
+      "annualIncome": 300651,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 185
+    },
+    "riskAssessment": {
+      "riskScore": 30,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "32732539",
+      "accountType": "BUSINESS",
+      "openDate": "2026-03-06",
+      "kycStatus": "REQUIRES_REVIEW",
+      "kycVerificationDate": "2026-03-25"
+    }
+  },
+  {
+    "customerId": "54d768df-0c27-4e5c-8de0-47275abcff29",
+    "personalInfo": {
+      "firstName": "Verna",
+      "lastName": "Wintheiser",
+      "fullName": "Verna Wintheiser",
+      "gender": "female",
+      "dateOfBirth": "1960-01-23",
+      "age": 66,
+      "nationality": "SH",
+      "email": "Verna_Wintheiser@yahoo.com",
+      "phone": "+17292644923"
+    },
+    "address": {
+      "street": "771 Sienna Key",
+      "city": "Schowaltercester",
+      "state": "TX",
+      "zipCode": "59106",
+      "country": "Guatemala"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "NATIONAL_ID",
+        "number": "HVKJBCJXK",
+        "issuingCountry": "BW",
+        "issueDate": "2024-12-23",
+        "expiryDate": "2035-08-28",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "VWHTJBHK47E1",
+        "issueDate": "2025-02-23"
+      }
+    },
+    "financialProfile": {
+      "occupation": "District Quality Officer",
+      "employer": "Sawayn, Reynolds and Walsh",
+      "annualIncome": 360920,
+      "sourceOfFunds": "EMPLOYMENT",
+      "expectedMonthlyTransactions": 178
+    },
+    "riskAssessment": {
+      "riskScore": 2,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "99156680",
+      "accountType": "BUSINESS",
+      "openDate": "2025-04-24",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2026-02-01"
+    }
+  },
+  {
+    "customerId": "9dcfc262-ae4b-4c55-a7e1-380bd6b213c3",
+    "personalInfo": {
+      "firstName": "Paul",
+      "lastName": "Lakin",
+      "fullName": "Paul Lakin",
+      "gender": "male",
+      "dateOfBirth": "1953-01-19",
+      "age": 73,
+      "nationality": "BM",
+      "email": "Paul.Lakin@hotmail.com",
+      "phone": "+18924570470"
+    },
+    "address": {
+      "street": "5626 Shyann Field",
+      "city": "Friesenstead",
+      "state": "CA",
+      "zipCode": "91731",
+      "country": "Reunion"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "5D4ILFYLG",
+        "issuingCountry": "MA",
+        "issueDate": "2018-02-15",
+        "expiryDate": "2030-12-12",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "G3UG9ARJO9YB",
+        "issueDate": "2024-09-16"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Forward Applications Strategist",
+      "employer": "Anderson and Sons",
+      "annualIncome": 478809,
+      "sourceOfFunds": "RETIREMENT",
+      "expectedMonthlyTransactions": 150
+    },
+    "riskAssessment": {
+      "riskScore": 48,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "52282445",
+      "accountType": "SAVINGS",
+      "openDate": "2023-07-29",
+      "kycStatus": "PENDING",
+      "kycVerificationDate": "2025-05-04"
+    }
+  },
+  {
+    "customerId": "8e107cb4-68fc-435f-b9f5-6de2d3b946a1",
+    "personalInfo": {
+      "firstName": "Travis",
+      "lastName": "Block",
+      "fullName": "Travis Block",
+      "gender": "male",
+      "dateOfBirth": "1984-07-31",
+      "age": 42,
+      "nationality": "HU",
+      "email": "Travis_Block@gmail.com",
+      "phone": "+12295387678"
+    },
+    "address": {
+      "street": "98753 County Road",
+      "city": "East Burdette",
+      "state": "AR",
+      "zipCode": "24497",
+      "country": "Papua New Guinea"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "RESIDENCE_PERMIT",
+        "number": "JBHV02JAB",
+        "issuingCountry": "CA",
+        "issueDate": "2024-07-08",
+        "expiryDate": "2029-03-25",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "TGYEE5EYGQGZ",
+        "issueDate": "2026-01-21"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Human Security Officer",
+      "employer": "Renner, Paucek and Champlin",
+      "annualIncome": 406203,
+      "sourceOfFunds": "RETIREMENT",
+      "expectedMonthlyTransactions": 74
+    },
+    "riskAssessment": {
+      "riskScore": 46,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "72342454",
+      "accountType": "BUSINESS",
+      "openDate": "2023-11-01",
+      "kycStatus": "REJECTED",
+      "kycVerificationDate": "2026-03-06"
+    }
+  },
+  {
+    "customerId": "3f77f381-d313-4637-9221-ff2718749bc5",
+    "personalInfo": {
+      "firstName": "Joseph",
+      "lastName": "Fahey",
+      "fullName": "Joseph Fahey",
+      "gender": "male",
+      "dateOfBirth": "1944-08-12",
+      "age": 82,
+      "nationality": "CL",
+      "email": "Joseph.Fahey@hotmail.com",
+      "phone": "+14678970756"
+    },
+    "address": {
+      "street": "67054 Colt Grove",
+      "city": "South Lilianetown",
+      "state": "AZ",
+      "zipCode": "82735",
+      "country": "United Kingdom"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "ECLPDBQSP",
+        "issuingCountry": "MN",
+        "issueDate": "2023-01-17",
+        "expiryDate": "2033-07-17",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "9VQFINRHOKG7",
+        "issueDate": "2025-03-27"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Principal Optimization Facilitator",
+      "employer": "McClure, Schultz and Stanton",
+      "annualIncome": 301453,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 189
+    },
+    "riskAssessment": {
+      "riskScore": 37,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "03337350",
+      "accountType": "SAVINGS",
+      "openDate": "2021-12-11",
+      "kycStatus": "PENDING",
+      "kycVerificationDate": "2025-05-01"
+    }
+  },
+  {
+    "customerId": "18c39a81-b6b0-4016-8855-c7ff53b8fca0",
+    "personalInfo": {
+      "firstName": "Angel",
+      "lastName": "Conn",
+      "fullName": "Angel Conn",
+      "gender": "male",
+      "dateOfBirth": "1945-10-13",
+      "age": 81,
+      "nationality": "CN",
+      "email": "Angel_Conn58@hotmail.com",
+      "phone": "+18059753104"
+    },
+    "address": {
+      "street": "24728 The Chase",
+      "city": "East Rowland",
+      "state": "NV",
+      "zipCode": "14022",
+      "country": "Virgin Islands, U.S."
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "Q6BMBXEVP",
+        "issuingCountry": "ET",
+        "issueDate": "2023-09-04",
+        "expiryDate": "2036-02-19",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "748GPDMCDBQK",
+        "issueDate": "2025-01-14"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Lead Response Engineer",
+      "employer": "Bode, Ruecker and Collier",
+      "annualIncome": 45042,
+      "sourceOfFunds": "RETIREMENT",
+      "expectedMonthlyTransactions": 122
+    },
+    "riskAssessment": {
+      "riskScore": 19,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "52777675",
+      "accountType": "CHECKING",
+      "openDate": "2024-10-22",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2025-10-02"
+    }
+  },
+  {
+    "customerId": "99922032-534e-4746-a593-f92898a5b356",
+    "personalInfo": {
+      "firstName": "Elias",
+      "lastName": "Doyle",
+      "fullName": "Elias Doyle",
+      "gender": "male",
+      "dateOfBirth": "1971-03-14",
+      "age": 55,
+      "nationality": "MF",
+      "email": "Elias.Doyle@hotmail.com",
+      "phone": "+18380796399"
+    },
+    "address": {
+      "street": "2978 Kenny Brook",
+      "city": "Patsychester",
+      "state": "AZ",
+      "zipCode": "97451",
+      "country": "Tajikistan"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "PASSPORT",
+        "number": "PAIHCPFJO",
+        "issuingCountry": "MR",
+        "issueDate": "2018-08-21",
+        "expiryDate": "2032-03-11",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "2WAWLDLV5THK",
+        "issueDate": "2025-05-13"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Regional Mobility Analyst",
+      "employer": "Carroll - Kertzmann",
+      "annualIncome": 417395,
+      "sourceOfFunds": "RETIREMENT",
+      "expectedMonthlyTransactions": 70
+    },
+    "riskAssessment": {
+      "riskScore": 80,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "85734294",
+      "accountType": "BUSINESS",
+      "openDate": "2022-10-21",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2025-10-18"
+    }
+  },
+  {
+    "customerId": "96e64eac-68de-4301-b5cf-2954538baf95",
+    "personalInfo": {
+      "firstName": "Gregg",
+      "lastName": "Lehner",
+      "fullName": "Gregg Lehner",
+      "gender": "male",
+      "dateOfBirth": "1947-04-23",
+      "age": 79,
+      "nationality": "MC",
+      "email": "Gregg.Lehner3@gmail.com",
+      "phone": "+10446368799"
+    },
+    "address": {
+      "street": "75719 N Broad Street",
+      "city": "Lucilecester",
+      "state": "MS",
+      "zipCode": "25811",
+      "country": "Latvia"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "RESIDENCE_PERMIT",
+        "number": "EMTUJEQOI",
+        "issuingCountry": "BY",
+        "issueDate": "2024-03-21",
+        "expiryDate": "2030-03-04",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "5PXJFDBTVIND",
+        "issueDate": "2026-03-12"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Regional Creative Engineer",
+      "employer": "Rice LLC",
+      "annualIncome": 448440,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 161
+    },
+    "riskAssessment": {
+      "riskScore": 78,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "43948620",
+      "accountType": "SAVINGS",
+      "openDate": "2023-08-17",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2026-01-24"
+    }
+  },
+  {
+    "customerId": "85d0234f-7719-4946-b7bc-af83e1f0c84a",
+    "personalInfo": {
+      "firstName": "Wilson",
+      "lastName": "Dicki",
+      "fullName": "Wilson Dicki",
+      "gender": "male",
+      "dateOfBirth": "1963-09-12",
+      "age": 63,
+      "nationality": "AF",
+      "email": "Wilson.Dicki48@hotmail.com",
+      "phone": "+17454363080"
+    },
+    "address": {
+      "street": "88234 S Main Street",
+      "city": "Lake Hoseabury",
+      "state": "WY",
+      "zipCode": "05169",
+      "country": "Maldives"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "NATIONAL_ID",
+        "number": "J03PNCYR0",
+        "issuingCountry": "TG",
+        "issueDate": "2023-06-13",
+        "expiryDate": "2029-12-07",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "V34DGIZTVOUR",
+        "issueDate": "2026-02-25"
+      }
+    },
+    "financialProfile": {
+      "occupation": "District Metrics Technician",
+      "employer": "Hodkiewicz - Bosco",
+      "annualIncome": 422673,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 134
+    },
+    "riskAssessment": {
+      "riskScore": 79,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "82528954",
+      "accountType": "CHECKING",
+      "openDate": "2023-08-23",
+      "kycStatus": "PENDING",
+      "kycVerificationDate": "2026-01-07"
+    }
+  },
+  {
+    "customerId": "c194e168-67ca-44a0-8817-8a815e36f54e",
+    "personalInfo": {
+      "firstName": "Stacy",
+      "lastName": "MacGyver",
+      "fullName": "Stacy MacGyver",
+      "gender": "female",
+      "dateOfBirth": "1968-07-15",
+      "age": 58,
+      "nationality": "CH",
+      "email": "Stacy_MacGyver@hotmail.com",
+      "phone": "+12143635788"
+    },
+    "address": {
+      "street": "68939 Greenfelder Spur",
+      "city": "Virginieworth",
+      "state": "CA",
+      "zipCode": "40241",
+      "country": "Mongolia"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "PASSPORT",
+        "number": "AZYQBOHSR",
+        "issuingCountry": "QA",
+        "issueDate": "2025-08-04",
+        "expiryDate": "2026-09-23",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "NGA8GCF7XJI1",
+        "issueDate": "2025-11-08"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Dynamic Markets Assistant",
+      "employer": "Willms - Robel",
+      "annualIncome": 364117,
+      "sourceOfFunds": "INHERITANCE",
+      "expectedMonthlyTransactions": 41
+    },
+    "riskAssessment": {
+      "riskScore": 80,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": true,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "28640681",
+      "accountType": "BUSINESS",
+      "openDate": "2026-02-09",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2025-10-08"
+    }
+  },
+  {
+    "customerId": "a3db9efc-e03c-47ac-bb0d-504207b7192f",
+    "personalInfo": {
+      "firstName": "Devin",
+      "lastName": "Pollich",
+      "fullName": "Devin Pollich",
+      "gender": "male",
+      "dateOfBirth": "1966-06-12",
+      "age": 60,
+      "nationality": "GG",
+      "email": "Devin_Pollich@gmail.com",
+      "phone": "+19688773641"
+    },
+    "address": {
+      "street": "350 Adams Parkway",
+      "city": "South Bernhardworth",
+      "state": "VT",
+      "zipCode": "59255",
+      "country": "Burundi"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "PASSPORT",
+        "number": "3LPBLHRWQ",
+        "issuingCountry": "CI",
+        "issueDate": "2019-12-01",
+        "expiryDate": "2034-09-29",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "FOV4DUBFN6ZG",
+        "issueDate": "2025-11-11"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Lead Interactions Liaison",
+      "employer": "Welch Inc",
+      "annualIncome": 255737,
+      "sourceOfFunds": "EMPLOYMENT",
+      "expectedMonthlyTransactions": 155
+    },
+    "riskAssessment": {
+      "riskScore": 92,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "67876718",
+      "accountType": "SAVINGS",
+      "openDate": "2023-11-08",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2025-06-12"
+    }
+  },
+  {
+    "customerId": "ebebca61-3a7c-4aca-a526-2bfbe54253a2",
+    "personalInfo": {
+      "firstName": "Samantha",
+      "lastName": "Leuschke",
+      "fullName": "Samantha Leuschke",
+      "gender": "female",
+      "dateOfBirth": "1963-08-06",
+      "age": 63,
+      "nationality": "GY",
+      "email": "Samantha.Leuschke@gmail.com",
+      "phone": "+11716294818"
+    },
+    "address": {
+      "street": "9671 Mitchell Harbor",
+      "city": "Pflugerville",
+      "state": "CA",
+      "zipCode": "25346",
+      "country": "Reunion"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "97WGHAOGZ",
+        "issuingCountry": "TW",
+        "issueDate": "2018-11-20",
+        "expiryDate": "2030-03-23",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "EYCMGPBEMMYX",
+        "issueDate": "2024-08-07"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Senior Assurance Producer",
+      "employer": "Nitzsche, Muller and Price",
+      "annualIncome": 204048,
+      "sourceOfFunds": "RETIREMENT",
+      "expectedMonthlyTransactions": 70
+    },
+    "riskAssessment": {
+      "riskScore": 18,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "08083852",
+      "accountType": "CHECKING",
+      "openDate": "2022-01-20",
+      "kycStatus": "REJECTED",
+      "kycVerificationDate": "2025-06-06"
+    }
+  },
+  {
+    "customerId": "4e3418fb-ef43-4ad8-adc3-0c488ba3405a",
+    "personalInfo": {
+      "firstName": "Lynette",
+      "lastName": "Blanda",
+      "fullName": "Lynette Blanda",
+      "gender": "female",
+      "dateOfBirth": "1958-11-01",
+      "age": 68,
+      "nationality": "NI",
+      "email": "Lynette.Blanda90@yahoo.com",
+      "phone": "+12436767904"
+    },
+    "address": {
+      "street": "82983 Frederick Prairie",
+      "city": "Johnsfield",
+      "state": "NM",
+      "zipCode": "77168",
+      "country": "Northern Mariana Islands"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "RESIDENCE_PERMIT",
+        "number": "NLE1JKOTI",
+        "issuingCountry": "TL",
+        "issueDate": "2022-07-07",
+        "expiryDate": "2029-08-22",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "AVBVNV3TLQ3I",
+        "issueDate": "2025-09-29"
+      }
+    },
+    "financialProfile": {
+      "occupation": "International Brand Facilitator",
+      "employer": "Kunde and Sons",
+      "annualIncome": 42366,
+      "sourceOfFunds": "BUSINESS",
+      "expectedMonthlyTransactions": 129
+    },
+    "riskAssessment": {
+      "riskScore": 34,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "31666273",
+      "accountType": "CHECKING",
+      "openDate": "2021-04-27",
+      "kycStatus": "REQUIRES_REVIEW",
+      "kycVerificationDate": "2025-10-28"
+    }
+  },
+  {
+    "customerId": "65459e07-3c1e-4f2f-baf6-082d8565aa21",
+    "personalInfo": {
+      "firstName": "Marie",
+      "lastName": "Paucek",
+      "fullName": "Marie Paucek",
+      "gender": "female",
+      "dateOfBirth": "1966-09-25",
+      "age": 60,
+      "nationality": "CU",
+      "email": "Marie.Paucek53@gmail.com",
+      "phone": "+11323618678"
+    },
+    "address": {
+      "street": "431 Beulah Mews",
+      "city": "Hamillshire",
+      "state": "NH",
+      "zipCode": "40993",
+      "country": "Austria"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "IVDQUCFMU",
+        "issuingCountry": "GR",
+        "issueDate": "2020-10-05",
+        "expiryDate": "2028-12-13",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "UFZZ7TEJ6MGF",
+        "issueDate": "2025-05-09"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Regional Response Developer",
+      "employer": "Beer - Schimmel",
+      "annualIncome": 493024,
+      "sourceOfFunds": "EMPLOYMENT",
+      "expectedMonthlyTransactions": 149
+    },
+    "riskAssessment": {
+      "riskScore": 46,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "60904994",
+      "accountType": "CHECKING",
+      "openDate": "2023-02-21",
+      "kycStatus": "REJECTED",
+      "kycVerificationDate": "2025-04-27"
+    }
+  },
+  {
+    "customerId": "8b482197-2a9d-4136-9833-a7ff2109a274",
+    "personalInfo": {
+      "firstName": "Dana",
+      "lastName": "Dicki",
+      "fullName": "Dana Dicki",
+      "gender": "male",
+      "dateOfBirth": "1960-11-02",
+      "age": 66,
+      "nationality": "NR",
+      "email": "Dana.Dicki@gmail.com",
+      "phone": "+14091848157"
+    },
+    "address": {
+      "street": "4500 Murazik Circles",
+      "city": "Lowetown",
+      "state": "AK",
+      "zipCode": "81675",
+      "country": "Luxembourg"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "NATIONAL_ID",
+        "number": "YZZCHNEIB",
+        "issuingCountry": "PN",
+        "issueDate": "2024-06-03",
+        "expiryDate": "2029-06-02",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "BIRY8EIJZVBU",
+        "issueDate": "2024-10-26"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Internal Infrastructure Orchestrator",
+      "employer": "Stiedemann, Wilkinson and Labadie",
+      "annualIncome": 81967,
+      "sourceOfFunds": "INHERITANCE",
+      "expectedMonthlyTransactions": 132
+    },
+    "riskAssessment": {
+      "riskScore": 72,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "46073567",
+      "accountType": "SAVINGS",
+      "openDate": "2025-10-09",
+      "kycStatus": "PENDING",
+      "kycVerificationDate": "2025-07-06"
+    }
+  },
+  {
+    "customerId": "f3025610-4258-4ec5-8fb7-fe2a1d9a72fc",
+    "personalInfo": {
+      "firstName": "Roosevelt",
+      "lastName": "Bruen-Schmitt",
+      "fullName": "Roosevelt Bruen-Schmitt",
+      "gender": "male",
+      "dateOfBirth": "1986-01-05",
+      "age": 40,
+      "nationality": "IR",
+      "email": "Roosevelt.Bruen-Schmitt19@hotmail.com",
+      "phone": "+10793246970"
+    },
+    "address": {
+      "street": "1072 Low Road",
+      "city": "Carlsbad",
+      "state": "ND",
+      "zipCode": "45925",
+      "country": "Sao Tome and Principe"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "NATIONAL_ID",
+        "number": "PYKFAMRQH",
+        "issuingCountry": "BH",
+        "issueDate": "2025-12-05",
+        "expiryDate": "2033-03-19",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "RCRBFSYFQKKE",
+        "issueDate": "2025-12-27"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Principal Applications Associate",
+      "employer": "Kuvalis, Barton and Wiegand",
+      "annualIncome": 106931,
+      "sourceOfFunds": "INHERITANCE",
+      "expectedMonthlyTransactions": 73
+    },
+    "riskAssessment": {
+      "riskScore": 67,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "03712466",
+      "accountType": "BUSINESS",
+      "openDate": "2026-02-07",
+      "kycStatus": "PENDING",
+      "kycVerificationDate": "2025-06-11"
+    }
+  },
+  {
+    "customerId": "b31114e0-bb3d-4156-b043-25ac791ed34d",
+    "personalInfo": {
+      "firstName": "Genevieve",
+      "lastName": "Haag",
+      "fullName": "Genevieve Haag",
+      "gender": "female",
+      "dateOfBirth": "1968-09-20",
+      "age": 58,
+      "nationality": "LT",
+      "email": "Genevieve_Haag73@gmail.com",
+      "phone": "+12383965675"
+    },
+    "address": {
+      "street": "5893 Rodger Estates",
+      "city": "Fort Orrinboro",
+      "state": "ME",
+      "zipCode": "54574",
+      "country": "Montserrat"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "RESIDENCE_PERMIT",
+        "number": "M4YBB0QHI",
+        "issuingCountry": "TC",
+        "issueDate": "2018-04-25",
+        "expiryDate": "2032-12-22",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "UWVZLVRJ3POA",
+        "issueDate": "2025-04-04"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Chief Infrastructure Supervisor",
+      "employer": "Turner, O'Hara and Waters",
+      "annualIncome": 252064,
+      "sourceOfFunds": "BUSINESS",
+      "expectedMonthlyTransactions": 124
+    },
+    "riskAssessment": {
+      "riskScore": 2,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "27417926",
+      "accountType": "CHECKING",
+      "openDate": "2024-01-21",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2025-08-23"
+    }
+  },
+  {
+    "customerId": "a68002e5-52e6-4249-b3f2-47071ad3add0",
+    "personalInfo": {
+      "firstName": "Victor",
+      "lastName": "Hammes",
+      "fullName": "Victor Hammes",
+      "gender": "male",
+      "dateOfBirth": "1997-01-19",
+      "age": 29,
+      "nationality": "AS",
+      "email": "Victor.Hammes@gmail.com",
+      "phone": "+11711871818"
+    },
+    "address": {
+      "street": "888 Leannon Fall",
+      "city": "Port Trevion",
+      "state": "UT",
+      "zipCode": "55743",
+      "country": "Oman"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "RESIDENCE_PERMIT",
+        "number": "BS0X4FZPU",
+        "issuingCountry": "GY",
+        "issueDate": "2016-11-28",
+        "expiryDate": "2026-10-08",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "VMJZMU5I4LNX",
+        "issueDate": "2025-02-27"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Central Factors Facilitator",
+      "employer": "Macejkovic Group",
+      "annualIncome": 113967,
+      "sourceOfFunds": "INHERITANCE",
+      "expectedMonthlyTransactions": 125
+    },
+    "riskAssessment": {
+      "riskScore": 11,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "41234422",
+      "accountType": "CHECKING",
+      "openDate": "2025-04-16",
+      "kycStatus": "REQUIRES_REVIEW",
+      "kycVerificationDate": "2025-06-06"
+    }
+  },
+  {
+    "customerId": "af562706-5d60-48ff-9852-a9c5ff8c0e71",
+    "personalInfo": {
+      "firstName": "Edwin",
+      "lastName": "Kassulke",
+      "fullName": "Edwin Kassulke",
+      "gender": "male",
+      "dateOfBirth": "1985-03-30",
+      "age": 41,
+      "nationality": "KW",
+      "email": "Edwin_Kassulke@hotmail.com",
+      "phone": "+15406673774"
+    },
+    "address": {
+      "street": "82856 Diana Alley",
+      "city": "Emmettview",
+      "state": "GA",
+      "zipCode": "68459",
+      "country": "Cameroon"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "QVLXALN3U",
+        "issuingCountry": "FI",
+        "issueDate": "2020-11-29",
+        "expiryDate": "2034-04-26",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "6EEWQ6QDNZRO",
+        "issueDate": "2026-02-08"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Investor Infrastructure Executive",
+      "employer": "Stanton Group",
+      "annualIncome": 162875,
+      "sourceOfFunds": "EMPLOYMENT",
+      "expectedMonthlyTransactions": 90
+    },
+    "riskAssessment": {
+      "riskScore": 18,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "36711604",
+      "accountType": "CHECKING",
+      "openDate": "2022-07-17",
+      "kycStatus": "PENDING",
+      "kycVerificationDate": "2025-05-09"
+    }
+  },
+  {
+    "customerId": "a42342af-7ec6-4392-9a50-b1c690a532b6",
+    "personalInfo": {
+      "firstName": "Lisa",
+      "lastName": "Friesen",
+      "fullName": "Lisa Friesen",
+      "gender": "female",
+      "dateOfBirth": "1969-05-11",
+      "age": 57,
+      "nationality": "GT",
+      "email": "Lisa_Friesen29@gmail.com",
+      "phone": "+14489648357"
+    },
+    "address": {
+      "street": "3800 N Broadway",
+      "city": "North Sage",
+      "state": "NM",
+      "zipCode": "97173",
+      "country": "Thailand"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "R2PAFSPA8",
+        "issuingCountry": "PA",
+        "issueDate": "2026-03-30",
+        "expiryDate": "2027-08-24",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "QNVYEWCLVURA",
+        "issueDate": "2025-08-26"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Senior Configuration Director",
+      "employer": "Homenick, Osinski and Abernathy",
+      "annualIncome": 470478,
+      "sourceOfFunds": "INHERITANCE",
+      "expectedMonthlyTransactions": 17
+    },
+    "riskAssessment": {
+      "riskScore": 56,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "85575087",
+      "accountType": "BUSINESS",
+      "openDate": "2025-06-02",
+      "kycStatus": "PENDING",
+      "kycVerificationDate": "2025-12-03"
+    }
+  },
+  {
+    "customerId": "3af81dc0-fc20-4021-833d-c3e1d6b1d6cd",
+    "personalInfo": {
+      "firstName": "Nicole",
+      "lastName": "Maggio",
+      "fullName": "Nicole Maggio",
+      "gender": "female",
+      "dateOfBirth": "1996-01-21",
+      "age": 30,
+      "nationality": "MD",
+      "email": "Nicole.Maggio@gmail.com",
+      "phone": "+19402535108"
+    },
+    "address": {
+      "street": "267 Bath Road",
+      "city": "North Maynard",
+      "state": "UT",
+      "zipCode": "16930",
+      "country": "Indonesia"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "SWQMT14HA",
+        "issuingCountry": "HK",
+        "issueDate": "2020-02-09",
+        "expiryDate": "2028-12-22",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "DSH5ZGCTBC3C",
+        "issueDate": "2025-03-02"
+      }
+    },
+    "financialProfile": {
+      "occupation": "International Branding Director",
+      "employer": "Predovic LLC",
+      "annualIncome": 473796,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 130
+    },
+    "riskAssessment": {
+      "riskScore": 60,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "72541232",
+      "accountType": "SAVINGS",
+      "openDate": "2024-02-27",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2026-04-20"
+    }
+  },
+  {
+    "customerId": "17b47dad-b30b-4c99-a9ca-f3fc3e4121a4",
+    "personalInfo": {
+      "firstName": "Kelly",
+      "lastName": "Mills",
+      "fullName": "Kelly Mills",
+      "gender": "male",
+      "dateOfBirth": "1961-07-08",
+      "age": 65,
+      "nationality": "CV",
+      "email": "Kelly_Mills21@gmail.com",
+      "phone": "+11231468378"
+    },
+    "address": {
+      "street": "796 Veterans Memorial Highway",
+      "city": "Quigleyton",
+      "state": "TN",
+      "zipCode": "35284",
+      "country": "Kiribati"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "RESIDENCE_PERMIT",
+        "number": "IMPTCTI1N",
+        "issuingCountry": "RW",
+        "issueDate": "2019-11-10",
+        "expiryDate": "2035-04-27",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "5NGCHQFHZ6EW",
+        "issueDate": "2025-05-04"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Central Tactics Coordinator",
+      "employer": "Hermann LLC",
+      "annualIncome": 460712,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 86
+    },
+    "riskAssessment": {
+      "riskScore": 53,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "96412731",
+      "accountType": "CHECKING",
+      "openDate": "2022-03-15",
+      "kycStatus": "REQUIRES_REVIEW",
+      "kycVerificationDate": "2025-07-12"
+    }
+  },
+  {
+    "customerId": "47887435-93d8-4c94-903b-763ff15ff952",
+    "personalInfo": {
+      "firstName": "Sherman",
+      "lastName": "Howell",
+      "fullName": "Sherman Howell",
+      "gender": "male",
+      "dateOfBirth": "1955-05-02",
+      "age": 71,
+      "nationality": "SL",
+      "email": "Sherman.Howell@yahoo.com",
+      "phone": "+17031125010"
+    },
+    "address": {
+      "street": "29741 Melissa Brook",
+      "city": "East Bria",
+      "state": "AL",
+      "zipCode": "94758",
+      "country": "Bolivia"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "PASSPORT",
+        "number": "VWWD3N6NR",
+        "issuingCountry": "MX",
+        "issueDate": "2021-06-11",
+        "expiryDate": "2029-12-29",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "GUU1TBBYSEMT",
+        "issueDate": "2025-10-08"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Human Functionality Assistant",
+      "employer": "Nitzsche - Glover",
+      "annualIncome": 280092,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 41
+    },
+    "riskAssessment": {
+      "riskScore": 24,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "20207729",
+      "accountType": "BUSINESS",
+      "openDate": "2025-07-12",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2025-05-07"
+    }
+  },
+  {
+    "customerId": "2ee5c043-b05f-4c36-a589-846a93064c5a",
+    "personalInfo": {
+      "firstName": "Mae",
+      "lastName": "Bashirian",
+      "fullName": "Mae Bashirian",
+      "gender": "female",
+      "dateOfBirth": "1960-02-13",
+      "age": 66,
+      "nationality": "GY",
+      "email": "Mae.Bashirian@hotmail.com",
+      "phone": "+13097702153"
+    },
+    "address": {
+      "street": "141 Walnut Street",
+      "city": "West Jeremy",
+      "state": "MA",
+      "zipCode": "92228",
+      "country": "Somalia"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "YLXZKEUJK",
+        "issuingCountry": "YE",
+        "issueDate": "2024-06-15",
+        "expiryDate": "2034-08-20",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "CWCLSSKEVUBW",
+        "issueDate": "2024-11-30"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Legacy Tactics Officer",
+      "employer": "Bechtelar Inc",
+      "annualIncome": 443736,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 166
+    },
+    "riskAssessment": {
+      "riskScore": 26,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "96670773",
+      "accountType": "SAVINGS",
+      "openDate": "2024-08-03",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2025-05-22"
+    }
+  },
+  {
+    "customerId": "dd768101-6922-44a6-877b-5b31e0b4863f",
+    "personalInfo": {
+      "firstName": "Clay",
+      "lastName": "Rau",
+      "fullName": "Clay Rau",
+      "gender": "male",
+      "dateOfBirth": "1956-01-27",
+      "age": 70,
+      "nationality": "ML",
+      "email": "Clay.Rau@yahoo.com",
+      "phone": "+15533164404"
+    },
+    "address": {
+      "street": "392 Casper Mission",
+      "city": "West Nellachester",
+      "state": "MN",
+      "zipCode": "23560",
+      "country": "Kiribati"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "ZXY8BKVE6",
+        "issuingCountry": "GG",
+        "issueDate": "2018-06-28",
+        "expiryDate": "2035-11-15",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "8TQTGYKM5SOI",
+        "issueDate": "2026-03-02"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Future Solutions Facilitator",
+      "employer": "Gleason, Goodwin and Walter",
+      "annualIncome": 369791,
+      "sourceOfFunds": "INHERITANCE",
+      "expectedMonthlyTransactions": 32
+    },
+    "riskAssessment": {
+      "riskScore": 97,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": true,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "37391307",
+      "accountType": "BUSINESS",
+      "openDate": "2024-01-21",
+      "kycStatus": "PENDING",
+      "kycVerificationDate": "2025-10-15"
+    }
+  },
+  {
+    "customerId": "acbef262-aa98-4326-b14f-ed94ab163205",
+    "personalInfo": {
+      "firstName": "Rick",
+      "lastName": "Legros",
+      "fullName": "Rick Legros",
+      "gender": "male",
+      "dateOfBirth": "1988-01-25",
+      "age": 38,
+      "nationality": "GA",
+      "email": "Rick.Legros@yahoo.com",
+      "phone": "+12813277038"
+    },
+    "address": {
+      "street": "2143 Ryley Crossroad",
+      "city": "Swaniawskiland",
+      "state": "CA",
+      "zipCode": "52357",
+      "country": "Papua New Guinea"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "PASSPORT",
+        "number": "LQMN1B5UU",
+        "issuingCountry": "AS",
+        "issueDate": "2024-10-13",
+        "expiryDate": "2031-10-28",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "0S3IVPUSIPRW",
+        "issueDate": "2025-10-26"
+      }
+    },
+    "financialProfile": {
+      "occupation": "District Program Liaison",
+      "employer": "Schoen, Dooley and Weimann",
+      "annualIncome": 147509,
+      "sourceOfFunds": "BUSINESS",
+      "expectedMonthlyTransactions": 133
+    },
+    "riskAssessment": {
+      "riskScore": 52,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "27098893",
+      "accountType": "BUSINESS",
+      "openDate": "2023-08-24",
+      "kycStatus": "REQUIRES_REVIEW",
+      "kycVerificationDate": "2026-03-05"
+    }
+  },
+  {
+    "customerId": "5f177bf9-d66e-4ef5-bea1-aab0ef5beda8",
+    "personalInfo": {
+      "firstName": "Sally",
+      "lastName": "Runte",
+      "fullName": "Sally Runte",
+      "gender": "female",
+      "dateOfBirth": "1973-03-09",
+      "age": 53,
+      "nationality": "JP",
+      "email": "Sally.Runte@gmail.com",
+      "phone": "+10011992911"
+    },
+    "address": {
+      "street": "205 Paul Oval",
+      "city": "Port Gillian",
+      "state": "LA",
+      "zipCode": "12838",
+      "country": "Central African Republic"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "NATIONAL_ID",
+        "number": "S4LGCWKC6",
+        "issuingCountry": "VC",
+        "issueDate": "2020-02-25",
+        "expiryDate": "2030-04-10",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "U5FSME0KLBUO",
+        "issueDate": "2025-04-27"
+      }
+    },
+    "financialProfile": {
+      "occupation": "International Markets Strategist",
+      "employer": "Jones LLC",
+      "annualIncome": 219393,
+      "sourceOfFunds": "EMPLOYMENT",
+      "expectedMonthlyTransactions": 28
+    },
+    "riskAssessment": {
+      "riskScore": 61,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "63253841",
+      "accountType": "BUSINESS",
+      "openDate": "2023-04-13",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2025-08-30"
+    }
+  },
+  {
+    "customerId": "fe592db5-c127-4e57-b32d-5ca9949f6228",
+    "personalInfo": {
+      "firstName": "Stephen",
+      "lastName": "Oberbrunner",
+      "fullName": "Stephen Oberbrunner",
+      "gender": "male",
+      "dateOfBirth": "1941-09-14",
+      "age": 85,
+      "nationality": "BZ",
+      "email": "Stephen_Oberbrunner20@yahoo.com",
+      "phone": "+13202553189"
+    },
+    "address": {
+      "street": "94098 S Franklin Street",
+      "city": "Trujillo Alto",
+      "state": "MD",
+      "zipCode": "73695",
+      "country": "Tokelau"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "NATIONAL_ID",
+        "number": "GPGLLSND2",
+        "issuingCountry": "PR",
+        "issueDate": "2023-08-22",
+        "expiryDate": "2033-12-07",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "UTILITY_BILL",
+        "referenceNumber": "KKKV2K8QSKPR",
+        "issueDate": "2024-08-07"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Corporate Response Technician",
+      "employer": "Feeney, Purdy and Hettinger",
+      "annualIncome": 49377,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 123
+    },
+    "riskAssessment": {
+      "riskScore": 15,
+      "riskLevel": "LOW",
+      "isPEP": true,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "45681890",
+      "accountType": "SAVINGS",
+      "openDate": "2025-02-22",
+      "kycStatus": "REJECTED",
+      "kycVerificationDate": "2025-12-13"
+    }
+  },
+  {
+    "customerId": "7b04b014-58e1-4796-ae30-fdaa151f6dd6",
+    "personalInfo": {
+      "firstName": "Bessie",
+      "lastName": "Bashirian",
+      "fullName": "Bessie Bashirian",
+      "gender": "female",
+      "dateOfBirth": "1953-11-03",
+      "age": 73,
+      "nationality": "DE",
+      "email": "Bessie_Bashirian@hotmail.com",
+      "phone": "+19561624716"
+    },
+    "address": {
+      "street": "17092 Braun Valleys",
+      "city": "Jeffersonville",
+      "state": "TN",
+      "zipCode": "79432",
+      "country": "Equatorial Guinea"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "RESIDENCE_PERMIT",
+        "number": "GN6PKNH8A",
+        "issuingCountry": "DE",
+        "issueDate": "2018-07-16",
+        "expiryDate": "2028-12-12",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "NMDPKDTMZIGH",
+        "issueDate": "2024-08-21"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Senior Group Orchestrator",
+      "employer": "Sanford, Hodkiewicz and Predovic",
+      "annualIncome": 239438,
+      "sourceOfFunds": "EMPLOYMENT",
+      "expectedMonthlyTransactions": 57
+    },
+    "riskAssessment": {
+      "riskScore": 96,
+      "riskLevel": "HIGH",
+      "isPEP": true,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "86793662",
+      "accountType": "SAVINGS",
+      "openDate": "2021-06-26",
+      "kycStatus": "REQUIRES_REVIEW",
+      "kycVerificationDate": "2025-08-19"
+    }
+  },
+  {
+    "customerId": "01c7dba2-0389-4157-94ac-731c76c64b10",
+    "personalInfo": {
+      "firstName": "Clint",
+      "lastName": "Langosh",
+      "fullName": "Clint Langosh",
+      "gender": "male",
+      "dateOfBirth": "1960-02-19",
+      "age": 66,
+      "nationality": "VE",
+      "email": "Clint.Langosh49@yahoo.com",
+      "phone": "+15342825326"
+    },
+    "address": {
+      "street": "531 Field Close",
+      "city": "Yasmeenville",
+      "state": "PA",
+      "zipCode": "80018",
+      "country": "Gabon"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "RESIDENCE_PERMIT",
+        "number": "I9YVCFRDS",
+        "issuingCountry": "CA",
+        "issueDate": "2019-09-15",
+        "expiryDate": "2032-05-12",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "NV8CWQGZOPT7",
+        "issueDate": "2026-04-14"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Human Marketing Director",
+      "employer": "Little - Goodwin",
+      "annualIncome": 418969,
+      "sourceOfFunds": "BUSINESS",
+      "expectedMonthlyTransactions": 160
+    },
+    "riskAssessment": {
+      "riskScore": 60,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "02339493",
+      "accountType": "CHECKING",
+      "openDate": "2023-07-17",
+      "kycStatus": "REJECTED",
+      "kycVerificationDate": "2026-03-25"
+    }
+  },
+  {
+    "customerId": "8e6042af-7a0e-418b-bdec-221eae4f58eb",
+    "personalInfo": {
+      "firstName": "Pat",
+      "lastName": "Braun",
+      "fullName": "Pat Braun",
+      "gender": "female",
+      "dateOfBirth": "2002-11-16",
+      "age": 24,
+      "nationality": "VC",
+      "email": "Pat.Braun38@hotmail.com",
+      "phone": "+16804781071"
+    },
+    "address": {
+      "street": "68001 E Washington Street",
+      "city": "Elmermouth",
+      "state": "RI",
+      "zipCode": "88117",
+      "country": "Saint Kitts and Nevis"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "BYMWBDC8N",
+        "issuingCountry": "MV",
+        "issueDate": "2020-09-17",
+        "expiryDate": "2027-05-29",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "UXRDWDF2DWWS",
+        "issueDate": "2025-10-09"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Regional Interactions Orchestrator",
+      "employer": "O'Kon - Lockman",
+      "annualIncome": 119122,
+      "sourceOfFunds": "RETIREMENT",
+      "expectedMonthlyTransactions": 11
+    },
+    "riskAssessment": {
+      "riskScore": 35,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "63166322",
+      "accountType": "SAVINGS",
+      "openDate": "2022-04-11",
+      "kycStatus": "REJECTED",
+      "kycVerificationDate": "2026-04-10"
+    }
+  },
+  {
+    "customerId": "6e4b8eb7-f204-4a16-9501-802005a59e15",
+    "personalInfo": {
+      "firstName": "Andrea",
+      "lastName": "Schmidt",
+      "fullName": "Andrea Schmidt",
+      "gender": "female",
+      "dateOfBirth": "2001-05-04",
+      "age": 25,
+      "nationality": "BT",
+      "email": "Andrea_Schmidt@gmail.com",
+      "phone": "+16300264635"
+    },
+    "address": {
+      "street": "20670 Brown Plain",
+      "city": "VonRuedenboro",
+      "state": "AZ",
+      "zipCode": "76501",
+      "country": "Zambia"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "RESIDENCE_PERMIT",
+        "number": "YHBPE8MVK",
+        "issuingCountry": "BY",
+        "issueDate": "2025-07-18",
+        "expiryDate": "2026-06-07",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "CMIQ9VLB0W4A",
+        "issueDate": "2025-04-28"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Senior Configuration Analyst",
+      "employer": "Schaefer, Ondricka and Schulist",
+      "annualIncome": 341113,
+      "sourceOfFunds": "BUSINESS",
+      "expectedMonthlyTransactions": 65
+    },
+    "riskAssessment": {
+      "riskScore": 74,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "43874248",
+      "accountType": "BUSINESS",
+      "openDate": "2023-02-28",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2025-05-10"
+    }
+  },
+  {
+    "customerId": "36da2bed-db8a-4051-9cee-e32828979c7a",
+    "personalInfo": {
+      "firstName": "Jerry",
+      "lastName": "Rodriguez",
+      "fullName": "Jerry Rodriguez",
+      "gender": "male",
+      "dateOfBirth": "1994-09-22",
+      "age": 32,
+      "nationality": "SH",
+      "email": "Jerry_Rodriguez@hotmail.com",
+      "phone": "+19122177925"
+    },
+    "address": {
+      "street": "35677 Hillside Close",
+      "city": "Lenorefort",
+      "state": "IL",
+      "zipCode": "92925",
+      "country": "Vanuatu"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "NATIONAL_ID",
+        "number": "2FTG5TG24",
+        "issuingCountry": "EG",
+        "issueDate": "2022-06-06",
+        "expiryDate": "2028-01-12",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "HREQDDCYIW74",
+        "issueDate": "2025-03-08"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Forward Group Supervisor",
+      "employer": "Beatty - Terry",
+      "annualIncome": 495270,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 126
+    },
+    "riskAssessment": {
+      "riskScore": 17,
+      "riskLevel": "LOW",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "92675033",
+      "accountType": "SAVINGS",
+      "openDate": "2023-09-22",
+      "kycStatus": "REQUIRES_REVIEW",
+      "kycVerificationDate": "2025-05-09"
+    }
+  },
+  {
+    "customerId": "c89def1b-4d3b-4ff7-a0b4-579c014a5740",
+    "personalInfo": {
+      "firstName": "Francis",
+      "lastName": "Kling",
+      "fullName": "Francis Kling",
+      "gender": "female",
+      "dateOfBirth": "1957-11-04",
+      "age": 69,
+      "nationality": "QA",
+      "email": "Francis_Kling@yahoo.com",
+      "phone": "+17322641237"
+    },
+    "address": {
+      "street": "9657 Bryce Shoal",
+      "city": "Chrisside",
+      "state": "IA",
+      "zipCode": "54612",
+      "country": "Dominican Republic"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "62VCLCBTC",
+        "issuingCountry": "TJ",
+        "issueDate": "2017-10-15",
+        "expiryDate": "2027-04-17",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "5TNFYUKTFLBT",
+        "issueDate": "2025-03-24"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Product Solutions Administrator",
+      "employer": "Boyle LLC",
+      "annualIncome": 217665,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 10
+    },
+    "riskAssessment": {
+      "riskScore": 65,
+      "riskLevel": "MEDIUM",
+      "isPEP": true,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "56146751",
+      "accountType": "CHECKING",
+      "openDate": "2024-08-16",
+      "kycStatus": "REJECTED",
+      "kycVerificationDate": "2025-11-11"
+    }
+  }
+]

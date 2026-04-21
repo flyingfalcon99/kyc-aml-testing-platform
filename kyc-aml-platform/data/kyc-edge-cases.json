@@ -1,0 +1,249 @@
+{
+  "expiredDocument": {
+    "customerId": "cf85f23b-4490-464d-b4ac-a0e8f336e6fe",
+    "personalInfo": {
+      "firstName": "Paul",
+      "lastName": "Durgan",
+      "fullName": "Paul Durgan",
+      "gender": "male",
+      "dateOfBirth": "1996-08-30",
+      "age": 30,
+      "nationality": "GR",
+      "email": "Paul.Durgan91@hotmail.com",
+      "phone": "+11183700016"
+    },
+    "address": {
+      "street": "56399 Norfolk Road",
+      "city": "Bergeberg",
+      "state": "AK",
+      "zipCode": "59470",
+      "country": "Reunion"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "3U60CNGNP",
+        "issuingCountry": "FK",
+        "issueDate": "2026-02-01",
+        "expiryDate": "2029-06-06",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "QVITK6L91HI6",
+        "issueDate": "2024-07-16"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Legacy Tactics Supervisor",
+      "employer": "Terry - Veum",
+      "annualIncome": 364554,
+      "sourceOfFunds": "INVESTMENTS",
+      "expectedMonthlyTransactions": 197
+    },
+    "riskAssessment": {
+      "riskScore": 39,
+      "riskLevel": "MEDIUM",
+      "isPEP": true,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "02357353",
+      "accountType": "BUSINESS",
+      "openDate": "2021-12-19",
+      "kycStatus": "VERIFIED",
+      "kycVerificationDate": "2026-01-24"
+    },
+    "identityDocuments.primaryId.isExpired": true,
+    "identityDocuments.primaryId.expiryDate": "2020-01-01"
+  },
+  "minorCustomer": {
+    "customerId": "c8e7e384-d5c5-4257-969b-134e9760e369",
+    "personalInfo": {
+      "firstName": "Nellie",
+      "lastName": "Funk",
+      "fullName": "Nellie Funk",
+      "gender": "female",
+      "dateOfBirth": "2009-04-21",
+      "age": 17,
+      "nationality": "CD",
+      "email": "Nellie.Funk79@hotmail.com",
+      "phone": "+13365978568"
+    },
+    "address": {
+      "street": "963 8th Street",
+      "city": "North Kacieberg",
+      "state": "NM",
+      "zipCode": "05298",
+      "country": "Samoa"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "ZU0KNJOGI",
+        "issuingCountry": "NU",
+        "issueDate": "2018-08-17",
+        "expiryDate": "2033-08-04",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "BANK_STATEMENT",
+        "referenceNumber": "TLRQ7JAMVFTO",
+        "issueDate": "2025-07-14"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Internal Usability Manager",
+      "employer": "Witting and Sons",
+      "annualIncome": 408066,
+      "sourceOfFunds": "EMPLOYMENT",
+      "expectedMonthlyTransactions": 32
+    },
+    "riskAssessment": {
+      "riskScore": 51,
+      "riskLevel": "MEDIUM",
+      "isPEP": false,
+      "isSanctioned": false,
+      "isAdverseMedia": false,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "30686044",
+      "accountType": "BUSINESS",
+      "openDate": "2023-05-30",
+      "kycStatus": "PENDING",
+      "kycVerificationDate": "2025-06-22"
+    }
+  },
+  "highRiskPEP": {
+    "customerId": "708f2618-14f8-4eb5-a979-8160a20c3a05",
+    "personalInfo": {
+      "firstName": "Eunice",
+      "lastName": "Murphy",
+      "fullName": "Eunice Murphy",
+      "gender": "female",
+      "dateOfBirth": "2003-11-22",
+      "age": 23,
+      "nationality": "KE",
+      "email": "Eunice.Murphy@hotmail.com",
+      "phone": "+10971815672"
+    },
+    "address": {
+      "street": "351 Nader Shoal",
+      "city": "Dareboro",
+      "state": "OH",
+      "zipCode": "81511",
+      "country": "Cayman Islands"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "IR5MH68WM",
+        "issuingCountry": "PM",
+        "issueDate": "2025-06-25",
+        "expiryDate": "2031-02-23",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "YACRL5XGSK7F",
+        "issueDate": "2026-02-11"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Chief Program Representative",
+      "employer": "Krajcik - MacGyver",
+      "annualIncome": 372041,
+      "sourceOfFunds": "INHERITANCE",
+      "expectedMonthlyTransactions": 43
+    },
+    "riskAssessment": {
+      "riskScore": 95,
+      "riskLevel": "HIGH",
+      "isPEP": true,
+      "isSanctioned": false,
+      "isAdverseMedia": true,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "45713509",
+      "accountType": "SAVINGS",
+      "openDate": "2024-01-29",
+      "kycStatus": "REQUIRES_REVIEW",
+      "kycVerificationDate": "2025-04-25"
+    }
+  },
+  "sanctionedCustomer": {
+    "customerId": "79b7fffb-f783-444f-8c37-b1f931ba2d58",
+    "personalInfo": {
+      "firstName": "Frankie",
+      "lastName": "Franey",
+      "fullName": "Frankie Franey",
+      "gender": "male",
+      "dateOfBirth": "1986-10-01",
+      "age": 40,
+      "nationality": "TD",
+      "email": "Frankie_Franey@gmail.com",
+      "phone": "+13647892590"
+    },
+    "address": {
+      "street": "5364 Grange Avenue",
+      "city": "Andrewburgh",
+      "state": "VT",
+      "zipCode": "12854",
+      "country": "Qatar"
+    },
+    "identityDocuments": {
+      "primaryId": {
+        "type": "DRIVERS_LICENSE",
+        "number": "R00Z7O9DY",
+        "issuingCountry": "SY",
+        "issueDate": "2020-02-09",
+        "expiryDate": "2028-07-17",
+        "isExpired": false
+      },
+      "secondaryId": {
+        "type": "TAX_RETURN",
+        "referenceNumber": "QHD3ZWP2UPH3",
+        "issueDate": "2025-11-22"
+      }
+    },
+    "financialProfile": {
+      "occupation": "Global Assurance Producer",
+      "employer": "Effertz, Dooley and Schoen",
+      "annualIncome": 478490,
+      "sourceOfFunds": "BUSINESS",
+      "expectedMonthlyTransactions": 197
+    },
+    "riskAssessment": {
+      "riskScore": 100,
+      "riskLevel": "HIGH",
+      "isPEP": false,
+      "isSanctioned": true,
+      "isAdverseMedia": true,
+      "lastScreeningDate": "2026-04-21"
+    },
+    "accountInfo": {
+      "accountNumber": "90592826",
+      "accountType": "BUSINESS",
+      "openDate": "2024-01-04",
+      "kycStatus": "PENDING",
+      "kycVerificationDate": "2025-06-21"
+    }
+  },
+  "missingFields": {
+    "customerId": "12a0c61c-1506-444d-8504-2c3c12c90bb8",
+    "personalInfo": {
+      "firstName": "Jane",
+      "lastName": null,
+      "email": null
+    },
+    "address": {},
+    "identityDocuments": {},
+    "riskAssessment": {
+      "riskScore": null
+    }
+  }
+}

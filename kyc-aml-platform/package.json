@@ -1,0 +1,33 @@
+{
+  "name": "kyc-aml-platform",
+  "version": "1.0.0",
+  "description": "KYC and Anti-Money Laundering Banking Platform - AI-Powered Testing Framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --coverage",
+    "test:kyc": "jest src/__tests__/kyc.test.js --verbose",
+    "test:aml": "jest src/__tests__/aml.test.js --verbose",
+    "test:integration": "jest src/__tests__/integration.test.js --verbose",
+    "generate:data": "node src/data-generators/runAll.js",
+    "generate:rtm": "node src/reports/generateRTM.js"
+  },
+  "keywords": ["KYC", "AML", "banking", "testing", "generative-ai", "faker"],
+  "author": "TechSpark Solutions",
+  "license": "MIT",
+  "dependencies": {
+    "@faker-js/faker": "^8.4.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/data-generators/runAll.js",
+      "!src/reports/generateRTM.js"
+    ],
+    "coverageReporters": ["text", "lcov", "html"],
+    "coverageDirectory": "coverage"
+  }
+}

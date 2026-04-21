@@ -1,0 +1,7 @@
+node_modules/
+coverage/
+reports/
+.env
+.DS_Store
+TechSpark_KYC_AML_Project_Report.docx
+*.log
